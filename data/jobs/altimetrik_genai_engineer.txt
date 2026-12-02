@@ -1,0 +1,20 @@
+Job Title: Generative AI Engineer (LLM & RAG)
+Company: Altimetrik
+Location: Chennai / Pune / Bengaluru, India (Hybrid)
+Experience: 6 - 9 years
+Compensation: INR 15 - 25 LPA
+
+About the Role:
+Altimetrik is looking for a Generative AI Engineer to build and deploy production LLM and RAG systems across enterprise digital engineering engagements.
+
+Key Responsibilities:
+- Design, build, and deploy production-ready Generative AI and LLM applications in Python.
+- Engineer RAG architectures covering document chunking, semantic search, embeddings, and prompt optimization.
+- Build backend integrations and microservices using FastAPI and REST APIs.
+- Work with vector databases (Pinecone, Chroma, FAISS, Azure AI Search) and orchestration frameworks (LangChain, LlamaIndex).
+- Apply NLP, PyTorch, and TensorFlow skills where model customization or fine-tuning is needed.
+
+Required Skills & Qualifications:
+- 6 - 9 years of software and AI/ML engineering experience.
+- Strong Python, PyTorch, TensorFlow, and NLP fundamentals.
+- Hands-on experience with LLMs, RAG, LangChain / LlamaIndex, FastAPI, and vector databases.

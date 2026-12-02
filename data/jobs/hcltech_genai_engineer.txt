@@ -1,0 +1,20 @@
+Job Title: Gen AI Engineer / Technical Specialist
+Company: HCLTech
+Location: Bangalore, Karnataka, India (Hybrid / On-site)
+Experience: 5 - 10 years
+
+About the Role:
+HCLTech is seeking an experienced Gen AI Engineer in Bangalore to architect and deliver enterprise-grade Generative AI solutions, RAG pipelines, and autonomous agentic systems for global clients.
+
+Key Responsibilities:
+- Design and build scalable LLM applications and Retrieval-Augmented Generation (RAG) workflows.
+- Develop single-agent and multi-agent AI systems using LangChain, LlamaIndex, LangGraph, and CrewAI.
+- Implement prompt engineering, guardrails, and structured evaluation pipelines for enterprise accuracy.
+- Integrate cloud AI platforms including Google Vertex AI (Gemini), AWS Bedrock, and Azure OpenAI.
+- Configure and tune vector databases such as Pinecone, FAISS, Milvus, Chroma, and pgvector.
+
+Required Skills & Qualifications:
+- 5 - 10 years of overall software/AI engineering experience with strong Python proficiency.
+- Deep hands-on expertise with LLMs, RAG, Agentic AI, and Prompt Engineering.
+- Proven experience with LangChain, LangGraph, CrewAI, or LlamaIndex.
+- Familiarity with Vector Databases (Pinecone, FAISS, Chroma) and cloud AI stacks (AWS/Azure/GCP).

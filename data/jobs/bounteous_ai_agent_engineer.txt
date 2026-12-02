@@ -1,0 +1,20 @@
+Job Title: Gen AI - Agent Engineer
+Company: Bounteous
+Location: Hyderabad / Bengaluru / Gurugram, India (Hybrid)
+Experience: 7 - 10 years
+
+About the Role:
+Bounteous is seeking a senior Gen AI - Agent Engineer to architect autonomous multi-step AI agents, enterprise RAG pipelines, and tool-calling workflows.
+
+Key Responsibilities:
+- Build stateful multi-agent workflows and tool-calling reasoning loops using LangGraph and LangChain.
+- Design end-to-end RAG pipelines including chunking, semantic retrieval, re-ranking, and evaluation.
+- Integrate Anthropic Claude (Anthropic SDK / AWS Bedrock) and Azure AI Search into enterprise systems.
+- Manage persistent application and vector data layers using PostgreSQL and cloud vector stores.
+- Mentor engineering teams on prompt orchestration, memory management, and production AI reliability.
+
+Required Skills & Qualifications:
+- 7 - 10 years of software engineering experience with strong Python proficiency.
+- Deep hands-on experience with LangGraph, LangChain, RAG, and agentic tool calling.
+- Experience with Anthropic SDK, Azure AI Search, PostgreSQL, and AWS/Azure cloud services.
+- Enterprise integration background (Java experience is a plus).

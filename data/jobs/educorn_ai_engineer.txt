@@ -1,0 +1,19 @@
+Job Title: AI Engineer (Generative AI, LLMs, RAG & Agentic AI)
+Company: Educorn Learning
+Location: Remote, India
+Experience: 2 - 4 years
+Compensation: INR 5 - 7 LPA
+
+About the Role:
+Educorn Learning is hiring a Remote AI Engineer to build Generative AI features, RAG pipelines, and workflow automation tools for our learning platform.
+
+Key Responsibilities:
+- Build and maintain Generative AI and RAG workflows powered by Large Language Models (LLMs).
+- Develop AI workflow automation and agentic AI assistants to support educational products.
+- Query and integrate structured data using SQL alongside unstructured knowledge bases.
+- Test, evaluate, and iterate on prompts and retrieval accuracy for reliable user answers.
+
+Required Skills & Qualifications:
+- 2 - 4 years of practical experience in Machine Learning, Generative AI, and LLMs.
+- Hands-on understanding of RAG, Agentic AI, SQL, and workflow automation.
+- Strong Python scripting and problem-solving skills in a remote team environment.

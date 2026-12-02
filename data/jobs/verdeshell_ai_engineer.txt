@@ -1,0 +1,21 @@
+Job Title: AI Engineer - Generative AI / LLM / RAG
+Company: Verdeshell
+Location: Bengaluru, Karnataka, India (On-site)
+Experience: 2 - 7 years
+Compensation: INR 6 - 15 LPA
+
+About the Role:
+Verdeshell is hiring an AI Engineer in Bengaluru to design and build production-grade Generative AI applications, Retrieval-Augmented Generation (RAG) pipelines, and multi-agent orchestration systems.
+
+Key Responsibilities:
+- Build end-to-end RAG pipelines including document ingestion, chunking strategies, embedding generation, hybrid retrieval, and semantic search.
+- Develop scalable backend services and REST APIs using Python and FastAPI to serve LLM and agentic workflows.
+- Implement AI agents and multi-agent orchestration using LangChain or LlamaIndex.
+- Manage and optimize vector databases such as Pinecone, Weaviate, or PostgreSQL (pgvector).
+- Integrate frontend applications (React.js) with streaming AI endpoints.
+
+Required Skills & Qualifications:
+- 2+ years of hands-on experience in Python and FastAPI.
+- Practical experience building RAG systems, vector search, and LLM integrations.
+- Familiarity with LangChain, LlamaIndex, and vector stores (Pinecone, Weaviate, pgvector).
+- Strong debugging, API design, and database skills (PostgreSQL).

@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+.env
+chroma_db/
+logs/
+.hf/
+warmup/expenses.json
+
+# Virtual environments
+.venv

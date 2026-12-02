@@ -1,0 +1,18 @@
+Job Title: AI Agent & LLM Developer
+Company: Hiringhood
+Location: Remote, India
+Experience: 6 - 8 years
+
+About the Role:
+Hiringhood is looking for an experienced AI Agent & LLM Developer (Remote) to design autonomous AI agents, semantic search pipelines, and production LLM applications.
+
+Key Responsibilities:
+- Architect and build AI agents with tool calling, multi-step planning loops, and external API integrations.
+- Implement semantic search and Retrieval-Augmented Generation (RAG) using vector databases.
+- Develop scalable LLM orchestration pipelines using Python and LangChain.
+- Deploy and monitor AI workloads on AWS or GCP cloud infrastructure.
+
+Required Skills & Qualifications:
+- 6 - 8 years of software development experience with deep Python expertise.
+- Proven hands-on experience in AI Agent development, LLMs, LangChain, and semantic search.
+- Strong familiarity with vector databases and cloud platforms (AWS / GCP).

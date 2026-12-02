@@ -1,0 +1,20 @@
+Job Title: Backend & AI Platform Engineer
+Company: Sarvam AI
+Location: Bengaluru, Karnataka, India (On-site)
+Experience: 2 - 6 years
+
+About the Role:
+Sarvam AI is building India's sovereign full-stack Generative AI platform. We are looking for Backend and AI Platform Engineers in Bengaluru to build high-throughput API platforms, model serving harnesses, and enterprise RAG and agent workflows.
+
+Key Responsibilities:
+- Design high-performance, low-latency REST and WebSocket streaming APIs using Python, FastAPI, and Go.
+- Build asynchronous multi-stage task orchestration pipelines and MCP servers for LLM, ASR, TTS, and Vision models.
+- Architect enterprise RAG pipelines and retrieval infrastructure handling multilingual unstructured documents.
+- Scale backend data layers with PostgreSQL (pgvector), Redis, and distributed task queues (Temporal).
+- Containerize and deploy reliable AI services on Kubernetes and Docker in cloud or air-gapped environments.
+
+Required Skills & Qualifications:
+- Strong software engineering foundation in Python (FastAPI, asyncio) and/or Go.
+- Hands-on experience with RAG pipelines, vector search, and production API design.
+- Experience with PostgreSQL, Redis, Docker, and Kubernetes.
+- Passion for building reliable, low-latency AI infrastructure.
