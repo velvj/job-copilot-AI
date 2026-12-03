@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "role": "AI Engineer",
+    "location": "Bengaluru",
+    "experience_years": 3,
+    "skills": ["Python", "FastAPI", "RAG", "LangChain", "ChromaDB"],
+    "open_to_remote": true,
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "role": "Machine Learning Engineer",
+    "location": "Chennai",
+    "experience_years": 4,
+    "skills": ["Python", "PyTorch", "Transformers", "Vector Search", "Docker"],
+    "open_to_remote": false,
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "role": "GenAI Backend Developer",
+    "location": "Hyderabad",
+    "experience_years": 2,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "pgvector", "Redis"],
+    "open_to_remote": true,
+    "is_active": true
+  },
+  {
+    "id": 4,
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@example.com",
+    "role": "Senior AI Agent Engineer",
+    "location": "Pune",
+    "experience_years": 6,
+    "skills": ["Python", "LangGraph", "Multi-Agent Systems", "Ragas", "AWS"],
+    "open_to_remote": true,
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "name": "Karthik Subramanian",
+    "email": "karthik.s@example.com",
+    "role": "Junior AI Engineer",
+    "location": "Bengaluru",
+    "experience_years": 1,
+    "skills": ["Python", "Gemini API", "Prompt Engineering", "SQL", "Git"],
+    "open_to_remote": true,
+    "is_active": true
+  },
+  {
+    "id": 6,
+    "name": "Ananya Gupta",
+    "email": "ananya.gupta@example.com",
+    "role": "NLP & RAG Engineer",
+    "location": "Gurugram",
+    "experience_years": 5,
+    "skills": ["Python", "LlamaIndex", "Qdrant", "DeepEval", "Kubernetes"],
+    "open_to_remote": false,
+    "is_active": true
+  },
+  {
+    "id": 7,
+    "name": "Vikram Reddy",
+    "email": "vikram.reddy@example.com",
+    "role": "LLM Platform Engineer",
+    "location": "Remote",
+    "experience_years": 7,
+    "skills": ["Python", "FastAPI", "vLLM", "Docker", "GCP"],
+    "open_to_remote": true,
+    "is_active": false
+  },
+  {
+    "id": 8,
+    "name": "Meera Iyer",
+    "email": "meera.iyer@example.com",
+    "role": "Applied AI Engineer",
+    "location": "Chennai",
+    "experience_years": 3,
+    "skills": ["Python", "RAG", "BM25", "Pydantic", "Streamlit"],
+    "open_to_remote": true,
+    "is_active": true
+  },
+  {
+    "id": 9,
+    "name": "Siddharth Joshi",
+    "email": "siddharth.joshi@example.com",
+    "role": "Full-Stack AI Developer",
+    "location": "Bengaluru",
+    "experience_years": 4,
+    "skills": ["Python", "FastAPI", "React", "LangChain", "Pinecone"],
+    "open_to_remote": false,
+    "is_active": true
+  },
+  {
+    "id": 10,
+    "name": "Divya Menon",
+    "email": "divya.menon@example.com",
+    "role": "AI Evaluation Engineer",
+    "location": "Remote",
+    "experience_years": 5,
+    "skills": ["Python", "Promptfoo", "Ragas", "Langfuse", "Pytest"],
+    "open_to_remote": true,
+    "is_active": true
+  }
+]
