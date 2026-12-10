@@ -1,0 +1,52 @@
+[
+    {
+        "question": "What distributed task queue does Sarvam AI use?",
+        "expected": "Temporal",
+        "source": "sarvam_ai_backend_engineer.txt"
+    },
+    {
+        "question": "What is the compensation range for the Generative AI Engineer role at Altimetrik?",
+        "expected": "INR 15 - 25 LPA",
+        "source": "altimetrik_genai_engineer.txt"
+    },
+    {
+        "question": "What is the location and compensation for Educorn Learning's AI Engineer role?",
+        "expected": "Remote, India; INR 5 - 7 LPA",
+        "source": "educorn_ai_engineer.txt"
+    },
+    {
+        "question": "How many years of experience does Bounteous require for Gen AI - Agent Engineer?",
+        "expected": "7 - 10 years",
+        "source": "bounteous_ai_agent_engineer.txt"
+    },
+    {
+        "question": "Which four agent frameworks are mentioned in the HCLTech job post?",
+        "expected": "LangChain, LlamaIndex, LangGraph, and CrewAI",
+        "source": "hcltech_genai_engineer.txt"
+    },
+    {
+        "question": "What data privacy law must MediSense Health Tech comply with?",
+        "expected": "DPDP Act 2023",
+        "source": "sample_medisense_ai_platform_engineer.pdf"
+    },
+    {
+        "question": "What evaluation framework does Finlytics Analytics use to measure faithfulness and answer relevance?",
+        "expected": "RAGAS",
+        "source": "sample_finlytics_llm_engineer.pdf"
+    },
+    {
+        "question": "What is the application deadline and p95 retrieval latency target at NimbusAI Labs?",
+        "expected": "31 January 2027; under 2 seconds",
+        "source": "sample_nimbusai_rag_engineer.pdf"
+    },
+    {
+        "question": "What is the CEO's salary at Sarvam AI?",
+        "expected": "I don't know",
+        "source": null
+    },
+    {
+        "question": "Does HCLTech offer a signing bonus or stock options?",
+        "expected": "I don't know",
+        "source": null
+    }
+]

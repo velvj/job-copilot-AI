@@ -5,6 +5,7 @@ import requests
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
+from rag.answer import answer
 
 load_dotenv()
 app = FastAPI(title="Job Copilot")
@@ -42,3 +43,13 @@ class GreetIn(BaseModel):
 def greet(body: GreetIn):
     print(f"Hello, {body.name}!")
     return {"message": f"Hello, {body.name}!"}
+
+
+class AskIn(BaseModel):
+    question: str
+    mode: str = "hybrid"
+
+
+@app.post("/ask")
+def ask(body: AskIn):
+    return answer(body.question, body.mode)
