@@ -2,6 +2,7 @@ import os
 
 import httpx
 import requests
+from agent import run_agent
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
@@ -53,3 +54,8 @@ class AskIn(BaseModel):
 @app.post("/ask")
 def ask(body: AskIn):
     return answer(body.question, body.mode)
+
+
+@app.post("/agent")
+def agent_route(body: AskIn):
+    return run_agent(body.question, verbose=False)

@@ -1,0 +1,28 @@
+Name: Aarav Sharma (Sample Resume for Testing)
+Role: AI Engineer (Generative AI, LLMs, RAG & Agentic AI)
+Location: Bengaluru, India (Open to Remote)
+Experience: 3 years
+
+Summary:
+AI Engineer with 3 years of hands-on experience building production LLM applications, Retrieval-Augmented Generation (RAG) pipelines, and agentic AI workflows in Python. Skilled in FastAPI backend services, vector databases, prompt engineering, and structured evaluation.
+
+Core Skills:
+- Languages & Frameworks: Python, FastAPI, asyncio, SQL, Pydantic
+- GenAI & Agentic AI: Large Language Models (LLMs), RAG pipelines, LangChain, LangGraph, prompt engineering, tool calling, workflow automation
+- Search & Vector Databases: Sentence-Transformers embeddings, Chroma, PostgreSQL (pgvector), FAISS, hybrid search (BM25 + vector)
+- LLM Providers & Eval: Google Gemini SDK, Anthropic Claude, RAGAS, LLM-as-a-judge evaluation
+- Infrastructure & DevOps: Docker, Git, GitHub Actions, REST APIs, Redis
+
+Experience:
+AI Engineer — BrightPath AI Solutions (2023 – Present)
+- Built end-to-end RAG pipelines over unstructured documents and PDFs using Python, FastAPI, Chroma, and pgvector.
+- Developed agentic AI assistants and workflow automation tools using LangChain and LangGraph with tool calling.
+- Integrated SQL queries alongside unstructured knowledge bases for hybrid enterprise search.
+- Evaluated prompt templates and retrieval accuracy with structured test sets to reduce hallucinations.
+
+Backend Python Developer — CloudScale Tech (2022 – 2023)
+- Designed REST APIs using Python and FastAPI backed by PostgreSQL and Redis.
+- Containerized backend microservices with Docker and wrote automated unit tests with pytest.
+
+Education:
+B.E. in Computer Science & Engineering
