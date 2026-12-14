@@ -1,7 +1,7 @@
 [project]
 name = "job-copilot"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI job-search assistant with RAG, agents and evals"
 readme = "README.md"
 authors = [
     { name = "velvj", email = "velmurugan465@gmail.com" }

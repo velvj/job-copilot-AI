@@ -14,3 +14,12 @@ warmup/expenses.json
 
 # Virtual environments
 .venv
+
+#warmups
+day0_check.py
+day1/
+day2/
+day3/
+day4/
+warmup/
+rag/test.py
