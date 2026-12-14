@@ -1,0 +1,21 @@
+#secrets - must NEVER go into an image
+.env
+
+#local-only folders (rebuild or not needed inside the container)
+.venv
+.git 
+.gitignore
+.vscode
+chroma_db
+logs
+.hf
+**/__pycache__
+**/*.pyc
+
+# warmup files the app doesn't use
+warmup
+day*
+
+# docker's own files
+Dockerfile
+.dockerignore
